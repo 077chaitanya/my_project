@@ -1,0 +1,7 @@
+create directory wit any name 
+git init
+create a file cat ,touch ex: cat > f1, touch file2
+git add . or given a file name
+git commit -m m is module  and given inside "" your commit name
+create repo in github and give the repo url and git remote push origin master
+last give your repo name and email
